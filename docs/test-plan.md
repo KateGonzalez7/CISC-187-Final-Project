@@ -5,12 +5,12 @@
 | Display direct flights from a valid airport | 2<br>MIA | All direct flights and distances are displayed. | IMAGE | Pass |
 | Enter an invalid airport code | 2<br>SDH | An error message indicates that the airport code is invalid. | IMAGE | Pass |
 | Find a shortest route between directly connected airports | 3<br>SAN<br>LAX | The direct route between the airports is displayed with a distance of 120 miles. | IMAGE | Pass |
-| Find a shortest route requiring multiple flights | 3<br>SAN<br>ORD | The shortest route is SAN -> LAS -> PHX -> ORD with a total distance of FIX miles. | IMAGE | Pass |
+| Find a shortest route requiring multiple flights | 3<br>SAN<br>ORD | The shortest route is SAN -> LAS -> PHX -> ORD with a total distance of 2070 miles. | IMAGE | Pass |
 | Test multiple possible routes and verify the route with the smallest total distance is selected | 3<br>SAN<br>SFO | The shortest route is SAN -> SFO, with a total distance of 431 miles. | IMAGE | Pass |
 | Test a better distance being discovered after an airport was previously added to the priority queue | 3<br>SAN<br>DEN | The shortest route is SAN -> SFO -> DEN, with a total distance of 1429 miles. | IMAGE | Pass |
 | Use the same airport as start and destination |  3<br>ATL<br>ATL | An error message saying the starting airport and destination cannot be the same. | IMAGE | Pass |
 | Test an unreachable destination | 3<br>SAN<br>DFW | A message saying no route was found. | IMAGE | Pass |
-| Verify route reconstruction displays airports in the correct order | 3<br>DEN<br>SAN | Shortest route is DEN -> SFO -> SAN with total distance of FIX miles | IMAGE | Pass |
+| Verify route reconstruction displays airports in the correct order | 3<br>SEA<br>PHX | Shortest route is SEA -> SFO -> LAX -> LAS -> PHX with a distance of 1707 miles | IMAGE | Pass |
 | Verify recursive DFS finds a reachable airport | 4<br>DFW<br>JFK | A message saying a route exists between the airports. | IMAGE | Pass |
 | Verify DFS reports an unreachable airport correctly | 4<br>SEA<br>ATL | A message saying a route does not exist between the airports. | IMAGE | Pass |
 | Verify reachable-airport traversal does not duplicate airports | 5<br>PHX | All reachable airports are displayed exactly once. | IMAGE | Pass |
