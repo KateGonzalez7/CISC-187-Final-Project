@@ -33,7 +33,7 @@
 ## Data Structures & Algorithms
 ### Airport: contains airport code and location
 ### Flight: contains destination index and distance
-### vector<Airport>: stores information of all airports
+### $vector<Airport>$: stores information of all airports
 ### vector<vector<Flight>>: disconnected, weighted graph representation of flight connections
 ### vector<bool>: records whether vertices have been visited to account for cycles and prevent infinite loops
 ### vector<int>: stores the indices corresponding to visited airports
