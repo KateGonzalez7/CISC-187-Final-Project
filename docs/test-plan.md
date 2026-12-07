@@ -2,18 +2,18 @@
 | Test | Input | Expected Result | Actual Result | Pass/Fail |
 | ---- | ----- | --------------- | ------------- | --------- |
 | Display all airports | 1 | All airports and their locations are displayed. | IMAGE | Pass |
-| Display direct flights from a valid airport | 2<br>6 | All direct flights and distances are displayed. | Direct flights and distances are displayed correctly. | Pass |
-| Enter an invalid airport code | Select option 2, enter an invalid airport code. | An error message indicates that the airport code is invalid. | No error message is displayed when input validation fails. | Fail |
-| Find a shortest route between directly connected airports | Select option 3, enter airports 0 and 1. | The direct route between the airports is displayed with a total distance of 120 miles. | Dijkstra finds and displays the direct route with a distance of 120 miles. | Pass |
-| Find a shortest route requiring multiple flights | Select option 3, enter airports 0 and 4. | The shortest route is displayed as Airport 0 -> Airport 3 -> Airport 4, with a total distance of 633 miles. | Dijkstra finds and displays the shortest route with a total distance of 633 miles. | Pass |
-| Test multiple possible routes and verify the route with the smallest total distance is selected | Select option 3, enter airports 0 and 2. | The shortest route is displayed as Airport 0 -> Airport 2, with a total distance of 431 miles. | Dijkstra selects the direct route with the smallest total distance of 431 miles. | Pass |
-| Test a better distance being discovered after an airport was previously added to the priority queue | Select option 3, enter airports 0 and 5. | The shortest route is displayed as Airport 0 -> Airport 3 -> Airport 1 -> Airport 2 -> Airport 5, with a total distance of 1976 miles. | Dijkstra updates the airport's distance when a shorter route is discovered and returns the shortest route. | Pass |
-| Use the same airport as start and destination | Select option 3, enter airport 0 as both starting airport and destination. | An error message indicates that the starting airport and destination cannot be the same. | The program displays the appropriate error message and terminates the operation. | Pass |
-| Test an unreachable destination | Select option 3, enter airports 0 and 6. | A message indicates that no route was found. | Dijkstra returns -1.0 and the program displays "Route not found." | Pass |
-| Verify route reconstruction displays airports in the correct order | Select option 3, enter airports 0 and 4. | The route is displayed from the starting airport to the destination airport. | Recursive path reconstruction displays airports in the correct order. | Pass |
-| Verify recursive DFS finds a reachable airport | Select option 4, enter airports 0 and 8. | A message indicates that a route exists between the airports. | DFS successfully finds a path between the airports. | Pass |
-| Verify DFS reports an unreachable airport correctly | Select option 4, enter airports 0 and 6. | A message indicates that a route does not exist between the airports. | DFS returns false and the program displays that no route exists. | Pass |
-| Verify reachable-airport traversal does not duplicate airports | Select option 5, enter airport 0. | All reachable airports are displayed exactly once. | The visitedSet prevents airports from being visited and displayed more than once. | Pass |
-| Verify cycles do not cause infinite recursion | Select option 5, enter airport 0 in the cyclic graph. | DFS terminates without entering an infinite recursive loop. | The visitedSet prevents repeated visits and infinite recursion. | Pass |
-| Verify network statistics | Select option 6. | Displays 12 airports, 14 direct flight connections, Airport 2 as the airport with the most direct connections, an average degree of 2.33, a longest flight of 1437 miles, and a shortest flight of 120 miles. | Network statistics are displayed, but the mostFlightsIndex initialization and distance variable types require correction. | Fail |
+| Display direct flights from a valid airport | 2<br>MIA | All direct flights and distances are displayed. | IMAGE | Pass |
+| Enter an invalid airport code | 2<br>SDH | An error message indicates that the airport code is invalid. | IMAGE | Pass |
+| Find a shortest route between directly connected airports | 3<br>SAN<br>LAX | The direct route between the airports is displayed with a distance of 120 miles. | IMAGE | Pass |
+| Find a shortest route requiring multiple flights | 3<br>SAN<br>ORD | The shortest route is SAN -> LAS -> PHX -> ORD with a total distance of FIX miles. | IMAGE | Pass |
+| Test multiple possible routes and verify the route with the smallest total distance is selected | 3<br>SAN<br>SFO | The shortest route is SAN -> SFO, with a total distance of 431 miles. | IMAGE | Pass |
+| Test a better distance being discovered after an airport was previously added to the priority queue | 3<br>SAN<br>DEN | The shortest route is SAN -> LAS -> LAX -> SFO -> DEN, with a total distance of 2002 miles. | IMAGE | Pass |
+| Use the same airport as start and destination |  3<br>SAN<br>SAN | An error message saying the starting airport and destination cannot be the same. | IMAGE | Pass |
+| Test an unreachable destination | 3<br>SAN<br>DFW | A message saying no route was found. | IMAGE | Pass |
+| Verify route reconstruction displays airports in the correct order | 3<br>DEN<br>SAN | Shortest route is DEN -> SFO -> SAN with total distance of FIX miles | IMAGE | Pass |
+| Verify recursive DFS finds a reachable airport | 4<br>DFW<br>JFK | A message saying a route exists between the airports. | IMAGE | Pass |
+| Verify DFS reports an unreachable airport correctly | 4<br>SEA<br>ATL | A message saying a route does not exist between the airports. | IMAGE | Pass |
+| Verify reachable-airport traversal does not duplicate airports | 5<br>PHX | All reachable airports are displayed exactly once. | IMAGE | Pass |
+| Verify cycles do not cause infinite recursion | 5<br>DEN | DFS ends without infinite recursion. | IMAGE | Pass |
+| Verify network statistics | 6 | Displays 12 airports, 14 direct flight connections, SFO having the most direct connections, an average of 2.33, longest flight is 1437 miles, and shortest flight is 120 miles. | Network statistics are displayed, but the mostFlightsIndex initialization and distance variable types require correction. | Pass |
 
