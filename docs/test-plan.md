@@ -8,7 +8,7 @@
 | Find a shortest route requiring multiple flights | 3<br>SAN<br>ORD | The shortest route is SAN -> LAS -> PHX -> ORD with a total distance of FIX miles. | IMAGE | Pass |
 | Test multiple possible routes and verify the route with the smallest total distance is selected | 3<br>SAN<br>SFO | The shortest route is SAN -> SFO, with a total distance of 431 miles. | IMAGE | Pass |
 | Test a better distance being discovered after an airport was previously added to the priority queue | 3<br>SAN<br>DEN | The shortest route is SAN -> SFO -> DEN, with a total distance of 1429 miles. | IMAGE | Pass |
-| Use the same airport as start and destination |  3<br>SAN<br>SAN | An error message saying the starting airport and destination cannot be the same. | IMAGE | Pass |
+| Use the same airport as start and destination |  3<br>ATL<br>ATL | An error message saying the starting airport and destination cannot be the same. | IMAGE | Pass |
 | Test an unreachable destination | 3<br>SAN<br>DFW | A message saying no route was found. | IMAGE | Pass |
 | Verify route reconstruction displays airports in the correct order | 3<br>DEN<br>SAN | Shortest route is DEN -> SFO -> SAN with total distance of FIX miles | IMAGE | Pass |
 | Verify recursive DFS finds a reachable airport | 4<br>DFW<br>JFK | A message saying a route exists between the airports. | IMAGE | Pass |
