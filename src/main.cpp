@@ -131,6 +131,7 @@ void displayDirectFlights(const vector<vector<Flight>> &graph, const vector<Airp
 	cout << "Type an airport code: ";
 	getline(cin, airportCode);
 	cout << "\n";
+	
 	if (isValidInput(airportCode, airports))
 	{
 		auto it = find_if(airports.begin(), airports.end(), [&](const Airport &a) { return a.code == airportCode;  });
@@ -152,10 +153,10 @@ void displayDirectFlights(const vector<vector<Flight>> &graph, const vector<Airp
 			}
 			cout << "\n";
 		}
-		else
-		{
-			cout << "Airport code is invalid.\n\n";
-		}
+	}
+	else
+	{
+		cout << "Airport code is invalid.\n\n";
 	}
 }
 
