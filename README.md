@@ -39,7 +39,7 @@
 ### vector<int>: stores the indices corresponding to visited airports
 ### vector<double>: records the cumulative distances between airports
 ### priority queue: prioritizes airport to be processed next based on shortest distance
-### References
+## References
 #### https://www.geeksforgeeks.org/cpp/implement-min-heap-using-stl/
 #### https://www.geeksforgeeks.org/cpp/comparator-in-cpp/
 #### https://www.geeksforgeeks.org/cpp/pair-in-cpp-stl/
