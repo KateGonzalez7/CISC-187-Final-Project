@@ -361,11 +361,11 @@ void displayReachableAirports(const vector<vector<Flight>>& graph, const vector<
 
 void displayNetworkStatistics(const vector<vector<Flight>> &graph, const vector<Airport> &airports)
 {	
-	size_t numAirports = airports.size();
 	double numDirectFlights = 0.0;
+	double longestDirectFlight = graph.at(0).at(0).distance;
+	double shortestDirectFlight = graph.at(0).at(0).distance;
+	size_t numAirports = airports.size();
 	size_t mostDirectFlights = graph.at(0).size();
-	size_t longestDirectFlight = graph.at(0).at(0).distance;
-	size_t shortestDirectFlight = graph.at(0).at(0).distance;
 	size_t mostFlightsIndex = graph.at(0).size();
 	size_t longestStart = 0;
 	size_t longestDest = 0;
