@@ -351,7 +351,7 @@ void displayReachableAirports(const vector<vector<Flight>>& graph, const vector<
 
 	for (size_t i = 0; i < airports.size(); i++)
 	{
-		if (visitedSet.at(i))
+		if (visitedSet.at(i) && i != startVertex)
 		{
 			cout << airports.at(i).code << " - " << airports.at(i).location << "\n";
 		}
