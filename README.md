@@ -34,10 +34,10 @@
 ### Airport: contains airport code and location
 ### Flight: contains destination index and distance
 ### vector\<Airport\>: stores information of all airports
-### vector<vector<Flight>>: disconnected, weighted graph representation of flight connections
-### vector<bool>: records whether vertices have been visited to account for cycles and prevent infinite loops
-### vector<int>: stores the indices corresponding to visited airports
-### vector<double>: records the cumulative distances between airports
+### vector\<vector\<Flight\>\>: disconnected, weighted graph representation of flight connections
+### vector\<bool\>: records whether vertices have been visited to account for cycles and prevent infinite loops
+### vector\<int\>: stores the indices corresponding to visited airports
+### vector\<double\>: records the cumulative distances between airports
 ### priority queue: prioritizes airport to be processed next based on shortest distance
 ## References
 #### https://www.geeksforgeeks.org/cpp/implement-min-heap-using-stl/
