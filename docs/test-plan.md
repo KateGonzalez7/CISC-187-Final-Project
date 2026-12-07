@@ -1,19 +1,18 @@
 
 | Test | Input | Expected Result | Actual Result | Pass/Fail |
 | ---- | ----- | --------------- | ------------- | --------- |
-| Display all airports | 1 | All airports and their locations are displayed. | IMAGE | Pass |
-| Display direct flights from a valid airport | 2<br>MIA | All direct flights and distances are displayed. | IMAGE | Pass |
-| Enter an invalid airport code | 2<br>SDH | An error message indicates that the airport code is invalid. | IMAGE | Pass |
-| Find a shortest route between directly connected airports | 3<br>SAN<br>LAX | The direct route between the airports is displayed with a distance of 120 miles. | IMAGE | Pass |
-| Find a shortest route requiring multiple flights | 3<br>SAN<br>ORD | The shortest route is SAN -> LAS -> PHX -> ORD with a total distance of 2070 miles. | IMAGE | Pass |
-| Test multiple possible routes and verify the route with the smallest total distance is selected | 3<br>SAN<br>SFO | The shortest route is SAN -> SFO, with a total distance of 431 miles. | IMAGE | Pass |
-| Test a better distance being discovered after an airport was previously added to the priority queue | 3<br>SAN<br>DEN | The shortest route is SAN -> SFO -> DEN, with a total distance of 1429 miles. | IMAGE | Pass |
-| Use the same airport as start and destination |  3<br>ATL<br>ATL | An error message saying the starting airport and destination cannot be the same. | IMAGE | Pass |
-| Test an unreachable destination | 3<br>SAN<br>DFW | A message saying no route was found. | IMAGE | Pass |
-| Verify route reconstruction displays airports in the correct order | 3<br>SEA<br>PHX | Shortest route is SEA -> SFO -> LAX -> LAS -> PHX with a distance of 1707 miles | IMAGE | Pass |
-| Verify recursive DFS finds a reachable airport | 4<br>DFW<br>JFK | A message saying a route exists between the airports. | IMAGE | Pass |
-| Verify DFS reports an unreachable airport correctly | 4<br>SEA<br>ATL | A message saying a route does not exist between the airports. | IMAGE | Pass |
-| Verify reachable-airport traversal does not duplicate airports | 5<br>PHX | All reachable airports are displayed exactly once. | IMAGE | Pass |
-| Verify cycles do not cause infinite recursion | 5<br>DEN | DFS ends without infinite recursion. | IMAGE | Pass |
-| Verify network statistics | 6 | Displays 12 airports, 14 direct flight connections, SFO having the most direct connections, an average of 2.33, longest flight is 1437 miles, and shortest flight is 120 miles. | IMAGE | Pass |
-
+| Display all airports | 1 | All airports and their locations are displayed. | <img width="652" height="867" alt="187test1" src="https://github.com/user-attachments/assets/5ddd31c7-3331-47d4-a7d9-7d35f49a2692" /> | Pass |
+| Display direct flights from a valid airport | 2<br>MIA | All direct flights and distances are displayed. | <img width="650" height="405" alt="187test2" src="https://github.com/user-attachments/assets/1b703bf5-4cf2-438f-b68c-7c0228c0e9b7" /> | Pass |
+| Enter an invalid airport code | 2<br>SDH | An error message indicates that the airport code is invalid. | <img width="656" height="337" alt="187test3" src="https://github.com/user-attachments/assets/e0e06561-7beb-4b17-940d-94e332afd2ea" /> | Pass |
+| Find a shortest route between directly connected airports | 3<br>SAN<br>LAX | The direct route between the airports is displayed with a distance of 120 miles. |   <img width="650" height="436" alt="187test4" src="https://github.com/user-attachments/assets/51139cce-bd8e-4696-9ed1-a7a9223f6dd8" /> | Pass |
+| Find a shortest route requiring multiple flights | 3<br>SAN<br>ORD | The shortest route is SAN -> LAS -> PHX -> ORD with a total distance of 2070 miles. | <img width="655" height="430" alt="187test5" src="https://github.com/user-attachments/assets/99fa98f1-e672-46aa-a58e-fd5c5f7dc67d" /> | Pass |
+| Test multiple possible routes and verify the route with the smallest total distance is selected | 3<br>SAN<br>SFO | The shortest route is SAN -> SFO, with a total distance of 431 miles. | <img width="651" height="430" alt="187test6" src="https://github.com/user-attachments/assets/62ef9320-78a3-45a9-9f0b-ad8aef022a21" /> | Pass |
+| Test a better distance being discovered after an airport was previously added to the priority queue | 3<br>SAN<br>DEN | The shortest route is SAN -> SFO -> DEN, with a total distance of 1429 miles. | <img width="650" height="435" alt="187test7" src="https://github.com/user-attachments/assets/47183c80-00f7-48cd-aa88-52af970675a5" /> | Pass |
+| Use the same airport as start and destination |  3<br>ATL<br>ATL | An error message saying the starting airport and destination cannot be the same. | <img width="647" height="357" alt="187test8" src="https://github.com/user-attachments/assets/a8d6f98b-cb4a-4caf-94cf-bfbcc59c9305" /> | Pass |
+| Test an unreachable destination | 3<br>SAN<br>DFW | A message saying no route was found. | <img width="647" height="357" alt="187test9" src="https://github.com/user-attachments/assets/e299848c-8b05-48df-ab7a-d30b2e11ba61" /> | Pass |
+| Verify route reconstruction displays airports in the correct order | 3<br>SEA<br>PHX | Shortest route is SEA -> SFO -> LAX -> LAS -> PHX with a distance of 1707 miles |<img width="646" height="435" alt="187test10" src="https://github.com/user-attachments/assets/5f1ec925-c80f-424c-8e84-7a3c8c0109f7" /> | Pass |
+| Verify recursive DFS finds a reachable airport | 4<br>DFW<br>JFK | A message saying a route exists between the airports. | <img width="650" height="382" alt="187test11" src="https://github.com/user-attachments/assets/8ff3f884-13c3-49f4-aec6-e343e1ce13a5" /> | Pass |
+| Verify DFS reports an unreachable airport correctly | 4<br>SEA<br>ATL | A message saying a route does not exist between the airports. | <img width="647" height="382" alt="187test12" src="https://github.com/user-attachments/assets/5eea613a-59ad-4e51-bcfa-b14c12b1306c" /> | Pass |
+| Verify reachable-airport traversal does not duplicate airports | 5<br>PHX | All reachable airports are displayed exactly once. | <img width="637" height="497" alt="187test13" src="https://github.com/user-attachments/assets/8b423d9b-8bbc-4ce4-bd5d-07ee9be899d9" /> | Pass |
+| Verify cycles do not cause infinite recursion | 5<br>DEN | DFS ends without infinite recursion. | <img width="642" height="487" alt="187test14" src="https://github.com/user-attachments/assets/b0ffb409-3394-4eea-a285-ae53edba2a0d" /> | Pass |
+| Verify network statistics | 6 | Displays 12 airports, 14 direct flight connections, SFO having the most direct connections, an average of 2.33, longest flight is 1437 miles, and shortest flight is 120 miles. | <img width="990" height="450" alt="187test15" src="https://github.com/user-attachments/assets/530b7e4a-5158-4892-a011-b8d653fa3209" /> | Pass |
