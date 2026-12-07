@@ -1,3 +1,7 @@
 # Analysis
 ### Adjacency List vs. Adjacency Matrix
-#### The space complexity of an adjacency matrix is $O(V^2)$ since it uses a symmetrical 2D array with a length of V. The space complexity of an adjacency list
+#### The space complexity of an adjacency matrix is $O(V^2)$ since it uses a symmetrical 2D array with a length of V. The space complexity of an adjacency list can be described as $O(V + 2E)$ to account for both the vertices and the edges being counted twice, one for each vertex sharing the edge. Strictly in terms of Big O notation, the space complexity is $O(V + E)$. For a sparse airline network, an adjacency matrix would take up too much unnecessary space, because most of the values would be zeros. This is why an adjacency list is more efficient. If an airline expands to 10,000 airports but have a low average of direct flight connections, an adjacency list is the better representation. There is no reason to use a matrix if more than half of the values will be unused. 
+### Recursive DFS
+#### The recursive DFS function requires memory to maintain the call stack and its space complexity is $O(V)$. 
+### Shortest-Path Processing
+#### The data structures requiring extra memory in the DijkstraAlgo() function are routeIndices, dist, Tset, and minPriorityQueue. All of these store additional information outside of the required data structures, graph and airports. In the worst case scenario, routeIndices, dist, and Tset will have space complexities of $O(V)$, while the one for the priority queue will be $O(E)$. Combining them together comes out to $O(3V + E)$ or simply $O(V + E)$.
